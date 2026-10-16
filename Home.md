@@ -59,7 +59,7 @@
 
 ## 获取游戏
 
-最新版本从 [Releases](https://github.com/LaoMoQAC/C-plusplus-game/releases) 下载。
+最新版本从 [Releases](https://github.com/LaoMoQAQ/C-plusplus-game/releases) 下载。
 
 免安装，解压后双击 `FourYears/game.exe` 即可运行。
 
@@ -67,7 +67,7 @@
 
 ## 开发
 
-源码托管在 [GitHub 仓库](https://github.com/LaoMoQAC/C-plusplus-game)。
+源码托管在 [GitHub 仓库](https://github.com/LaoMoQAQ/C-plusplus-game)。
 
 编译、剧本格式、存档格式等技术细节见仓库 `README.md`。
 
